@@ -1,0 +1,30 @@
+# iThunder AI Workspace EDU – bản phát hành
+
+Kho này chỉ chứa **bản phát hành** (Releases) của ứng dụng **iThunder AI Workspace EDU**, giao diện của
+**iThunder AI OS Bản Giáo dục** do AI-TECH Center, Trường Đại học Văn Lang phát triển. Mã nguồn không nằm ở đây.
+
+iThunder AI Workspace EDU là ứng dụng riêng, **cài song song** được với iThunder AI Workspace 6.12.x (bản Doanh nghiệp,
+kho [ai-workspace](https://github.com/hoangleminhvlu/ai-workspace)).
+
+## Tải về
+
+[Releases mới nhất](https://github.com/hoangleminhvlu/ai-workspace-edu-releases/releases/latest): Windows 11, Linux,
+Android (bản dùng thử, chưa ký số với Windows; iOS, iPadOS, macOS chưa phát hành). Mỗi bản kèm `SHA256SUMS.txt` để kiểm
+tra tệp tải về và hướng dẫn cài đặt.
+
+> Hiện chưa có bản phát hành nào: bản EDU đầu tiên đang được chuẩn bị.
+
+## Dùng ứng dụng
+
+1. Cài ứng dụng theo hướng dẫn kèm bản phát hành.
+2. Mở ứng dụng, nhập địa chỉ AI Gateway do Quản trị viên của Tổ chức (trường, khoa) cung cấp, dạng
+   `https://<IP_AI_GATEWAY>` hoặc tên miền của Tổ chức. Ứng dụng không có sẵn danh sách AI Gateway hay Tổ chức.
+3. Đăng nhập bằng PassCode gửi qua Email, rồi xác nhận khuôn mặt (FaceID) theo hướng dẫn trên màn hình.
+
+## Tài liệu và hỗ trợ
+
+- Tài liệu iThunder AI OS (TL1 Hướng dẫn sử dụng, TL2 Cài đặt và Vận hành, TL3 Bản Giáo dục):
+  [ai-os-reference](https://github.com/hoangleminhvlu/ai-os-reference/tree/main/aios-docs).
+- [Issues](https://github.com/hoangleminhvlu/ai-workspace-edu-releases/issues): báo lỗi công khai. **Không đăng** PassCode,
+  mã truy cập, khóa Trợ lý AI (`ith_...`), địa chỉ AI Gateway nội bộ hay ảnh có thông tin cá nhân.
+- Vấn đề tài khoản, quyền: liên hệ Quản trị viên của Tổ chức bạn.
