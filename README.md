@@ -9,10 +9,10 @@ kho [ai-workspace](https://github.com/hoangleminhvlu/ai-workspace)).
 ## Tải về
 
 [Releases mới nhất](https://github.com/hoangleminhvlu/ai-workspace-edu-releases/releases/latest): Windows 11, Linux,
-Android (bản dùng thử, chưa ký số với Windows; iOS, iPadOS, macOS chưa phát hành). Mỗi bản kèm `SHA256SUMS.txt` để kiểm
+Android (bản dùng thử; bộ cài Windows chưa ký số; iOS, iPadOS, macOS chưa phát hành). Mỗi gói kèm tài liệu TL1 và TL3. Mỗi bản kèm `SHA256SUMS.txt` để kiểm
 tra tệp tải về và hướng dẫn cài đặt.
 
-> Hiện chưa có bản phát hành nào: bản EDU đầu tiên đang được chuẩn bị.
+> Bản mới nhất: **6.12.13** (13/12/2026, bản phát hành đầu tiên, dùng thử).
 
 ## Dùng ứng dụng
 
