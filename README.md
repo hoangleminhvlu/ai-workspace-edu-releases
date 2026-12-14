@@ -12,8 +12,10 @@ kho [ai-workspace](https://github.com/hoangleminhvlu/ai-workspace)).
 Android (bản dùng thử; bộ cài Windows chưa ký số; iOS, iPadOS, macOS chưa phát hành). Mỗi gói kèm tài liệu TL1 và TL3. Mỗi bản kèm `SHA256SUMS.txt` để kiểm
 tra tệp tải về và hướng dẫn cài đặt.
 
-> Bản mới nhất: **6.12.14** (14/12/2026, dùng thử): giao diện gọn cho điện thoại (thanh tab AI, Trao đổi, Tra cứu, Lớp học,
-> Tôi; các chức năng quản trị dùng trên máy tính hoặc máy tính bảng). Bản đầu tiên 6.12.13 (13/12/2026).
+> Bản mới nhất: **6.12.15** (15/12/2026, dùng thử): thiết bị tin cậy cho điện thoại (sau một lần quét FaceID, điện thoại được
+> tin cậy 30 ngày, lần sau chỉ cần PassCode; thao tác quan trọng phải nhập lại PassCode; cần AI Platform của Tổ chức đã cập nhật).
+> 6.12.14 (14/12/2026): giao diện gọn cho điện thoại (thanh tab AI, Trao đổi, Tra cứu, Lớp học, Tôi; các chức năng quản trị dùng
+> trên máy tính hoặc máy tính bảng). Bản đầu tiên 6.12.13 (13/12/2026).
 
 ## Dùng ứng dụng
 
